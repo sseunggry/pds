@@ -1,0 +1,44 @@
+// only component
+
+// 공통
+@forward '../common/include';
+
+// component
+@forward 'button';
+@forward 'tab';
+@forward 'table';
+@forward 'text_list';
+@forward 'modal';
+@forward 'help_panel';
+@forward 'accordion';
+@forward 'spinner';
+@forward 'contextual_help';
+@forward 'tooltip';
+@forward 'file_upload';
+@forward 'coach_mark';
+@forward 'disclosure';
+@forward 'skip_link';
+@forward 'masthead';
+@forward 'header';
+@forward 'main_menu';
+@forward 'footer';
+@forward 'identifier';
+@forward 'side_navigation';
+@forward 'structured_list';
+@forward 'critical_alerts';
+@forward 'in_page_navigation';
+@forward 'carousel';
+@forward 'pagination';
+@forward 'breadcrumb';
+@forward 'step_indicator';
+@forward 'badge';
+@forward 'tag';
+@forward 'form_layout';
+@forward 'input';
+@forward 'select';
+@forward 'form_check';
+@forward 'form_chip';
+@forward 'switch';
+@forward 'calendar';
+@forward 'resize';
+@forward 'language_switcher';
